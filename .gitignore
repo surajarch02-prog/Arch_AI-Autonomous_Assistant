@@ -33,3 +33,18 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# local data and secrets
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+*.sqlite3
+*.log
+*.gguf
+*.zip

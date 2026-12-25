@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="210" viewBox="0 0 720 210" role="img" aria-label="Kali style terminal: Arch AI">
+<rect width="720" height="210" rx="10" fill="#1f2229"/>
+<path d="M0 10a10 10 0 0 1 10-10h700a10 10 0 0 1 10 10v24H0z" fill="#2e3440"/>
+<circle cx="668" cy="17" r="6" fill="#6b7280"/><circle cx="696" cy="17" r="6" fill="#e5484d"/>
+<g font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14">
+<text x="360" y="22" text-anchor="middle" fill="#cfd3da" font-size="13">kali@localhost: ~</text>
+<text x="24" y="62" fill="#367bf0" xml:space="preserve">┌──(<tspan fill="#ffffff">/data/data/com.termux/files/home/kali-arm64</tspan>)─(<tspan fill="#ff5c57" font-weight="bold">kali㉿localhost</tspan>)-[<tspan fill="#ffffff">~</tspan>]</text>
+<text x="24" y="84" fill="#367bf0" xml:space="preserve">└─<tspan fill="#ff5c57">$</tspan> <tspan fill="#5ccfe6">cat</tspan> <tspan fill="#ffffff">arch-ai.txt</tspan></text>
+<text x="24" y="118" fill="#ffffff" font-size="24" font-weight="bold">Arch AI</text>
+<text x="24" y="142" fill="#a6accd">Autonomous Assistant · Evidence-based development</text>
+<text x="24" y="172" fill="#367bf0" xml:space="preserve">┌──(<tspan fill="#ffffff">/data/data/com.termux/files/home/kali-arm64</tspan>)─(<tspan fill="#ff5c57" font-weight="bold">kali㉿localhost</tspan>)-[<tspan fill="#ffffff">~</tspan>]</text>
+<text x="24" y="194" fill="#367bf0" xml:space="preserve">└─<tspan fill="#ff5c57">$</tspan> <tspan fill="#ffffff">█</tspan></text>
+</g>
+</svg>
