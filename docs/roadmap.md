@@ -1,7 +1,8 @@
 # Roadmap
 
 - [ ] Approve the Master Architecture
-- [ ] Authorize implementation
-- [ ] Build the Digital Sensory Input System
-- [ ] Test it and record evidence
+- [x] First prototype of the Input System (text, JSON, files, queue)
+- [x] Unit tests for the prototype (5 passing)
+- [ ] Test on Termux and Kali NetHunter (ARM64)
+- [ ] JSON Schema validation
 - [ ] Plan the next module
